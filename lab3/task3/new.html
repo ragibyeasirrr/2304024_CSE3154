@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hall Seat Application Form</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 20px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .header h2 {
+      color: #1b365d;
+      margin-bottom: 5px;
+    }
+    .header h3 {
+      margin-top: 0;
+      font-weight: normal;
+      color: #333;
+    }
+    .form-container {
+      max-width: 650px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 25px 30px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+    .full-width {
+      grid-column: span 2;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+    label {
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #222;
+    }
+    input[type="text"],
+    input[type="tel"],
+    input[type="email"],
+    input[type="date"],
+    select,
+    textarea {
+      padding: 8px 10px;
+      border: 1px solid #bbb;
+      border-radius: 4px;
+      font-size: 14px;
+      width: 100%;
+    }
+    .radio-group {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      padding-top: 6px;
+    }
+    .radio-group label {
+      font-weight: normal;
+      margin: 0;
+    }
+    .checkbox-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 5px;
+    }
+    .checkbox-group label {
+      font-weight: normal;
+      margin: 0;
+    }
+    .button-group {
+      text-align: center;
+      margin-top: 10px;
+    }
+    input[type="submit"],
+    input[type="reset"] {
+      padding: 10px 22px;
+      border: none;
+      border-radius: 4px;
+      font-size: 15px;
+      cursor: pointer;
+      color: #fff;
+      margin: 0 5px;
+    }
+    input[type="submit"] {
+      background-color: #0d6efd;
+    }
+    input[type="reset"] {
+      background-color: #6c757d;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h2>Rajshahi University of Engineering &amp; Technology</h2>
+    <h3>Hall Seat Application Form</h3>
+  </div>
+
+  <form class="form-container">
+    <div class="form-grid">
+
+      <div class="form-group full-width">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="father">Father's Name</label>
+        <input type="text" id="father" name="father" required>
+      </div>
+
+      <div class="form-group">
+        <label for="mother">Mother's Name</label>
+        <input type="text" id="mother" name="mother" required>
+      </div>
+
+      <div class="form-group">
+        <label for="roll">Roll No.</label>
+        <input type="text" id="roll" name="roll" required>
+      </div>
+
+      <div class="form-group">
+        <label for="reg">Registration No.</label>
+        <input type="text" id="reg" name="reg" required>
+      </div>
+
+      <div class="form-group">
+        <label for="dept">Department</label>
+        <select id="dept" name="dept">
+          <option value="ETE">ETE</option>
+          <option value="EEE">EEE</option>
+          <option value="CSE">CSE</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="year">Year/Semester</label>
+        <select id="year" name="year">
+          <option value="1st">1st Year</option>
+          <option value="2nd">2nd Year</option>
+          <option value="3rd">3rd Year</option>
+          <option value="4th">4th Year</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Gender</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" value="Male"> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob">
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone">
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+      </div>
+
+      <div class="form-group">
+        <label for="hall">Preferred Hall</label>
+        <select id="hall" name="hall">
+          <option value="Hall 1">Hall 1</option>
+          <option value="Hall 2">Hall 2</option>
+          <option value="Hall 3">Hall 3</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Seat Type</label>
+        <div class="radio-group">
+          <label><input type="radio" name="seat" value="Single"> Single</label>
+          <label><input type="radio" name="seat" value="Shared"> Shared</label>
+        </div>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="cgpa">Previous CGPA</label>
+        <input type="text" id="cgpa" name="cgpa">
+      </div>
+
+      <div class="form-group full-width">
+        <label for="address">Address</label>
+        <textarea id="address" name="address" rows="3"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="gname">Guardian's Name</label>
+        <input type="text" id="gname" name="gname">
+      </div>
+
+      <div class="form-group">
+        <label for="gphone">Guardian's Phone</label>
+        <input type="tel" id="gphone" name="gphone">
+      </div>
+
+      <div class="checkbox-group full-width">
+        <input type="checkbox" id="agree" name="agree" required>
+        <label for="agree">I declare that all the information above is true.</label>
+      </div>
+
+      <div class="button-group full-width">
+        <input type="submit" value="Apply">
+        <input type="reset" value="Reset">
+      </div>
+
+    </div>
+  </form>
+
+</body>
+</html>
